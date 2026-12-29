@@ -41,7 +41,7 @@ This is a frontend-only portfolio project. The website uses fictional content an
 
 ## Live Demo
 
-[Add your GitHub Pages URL here]
+[https://neha-hemnani-dev.github.io/skillbridge/]
 
 ## Author
 
