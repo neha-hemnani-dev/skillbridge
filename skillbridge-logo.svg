@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="300" height="63" viewBox="0 0 300 63"
+     role="img" aria-labelledby="title">
+  <title id="title">SkillBridge</title>
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2864E8"/>
+      <stop offset="1" stop-color="#1744B8"/>
+    </linearGradient>
+    <linearGradient id="bridge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0878C8"/>
+      <stop offset="1" stop-color="#08BFAF"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#08AFCB"/>
+      <stop offset="1" stop-color="#08C5B5"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Abstract bridge / connection mark -->
+  <path d="M2 61 L2 15 L16 9 L16 61 Z" fill="url(#blue)"/>
+  <path d="M47 61 L47 7 L61 2 L61 61 Z" fill="url(#cyan)"/>
+  <path d="M8 61 C17 39 28 28 40 28 C52 28 63 39 73 61
+           L62 61 C54 45 47 39 40 39 C32 39 25 46 19 61 Z"
+        fill="url(#bridge)"/>
+  <path d="M16 61 C24 48 31 43 40 43 C49 43 57 49 65 61"
+        fill="none" stroke="#087DAF" stroke-width="5" opacity=".65"/>
+
+  <!-- Wordmark -->
+  <text x="82" y="48" font-family="Arial, Helvetica, sans-serif"
+        font-size="42" font-weight="600" letter-spacing="-1.7"
+        fill="#FFFFFF">Skill</text>
+  <text x="163" y="48" font-family="Arial, Helvetica, sans-serif"
+        font-size="42" font-weight="600" letter-spacing="-1.7"
+        fill="url(#cyan)">Bridge</text>
+</svg>
